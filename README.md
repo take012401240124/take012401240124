@@ -18,6 +18,20 @@ https://kakuya.booth.pm/
 Instagram
 @take012401240124
 
+## 作品
+
+循環型ファイアウォール（広告）
+
+![循環型ファイアウォール](images/ad.jpg)
+
+日本書紀の神々 ― スサノオとヤマタノオロチ
+
+![スサノオとヤマタノオロチ](images/myth.jpg)
+
+癒しの一枚 ― 川の灯り
+
+![癒しの一枚](images/healing.jpg)
+
 ---
 
 I build a firewall that doesn't block — it digests, remembers, and grows a guardian dragon.
