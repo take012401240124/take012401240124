@@ -15,6 +15,9 @@
 BOOTH「幡夜竹の里」
 https://kakuya.booth.pm/
 
+公式サイト
+https://take012401240124.github.io/
+
 Instagram
 @take012401240124
 
